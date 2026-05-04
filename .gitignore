@@ -1,0 +1,14 @@
+# Environnement virtuel
+venv/
+.env
+
+# Données (trop lourd pour Git)
+data/*.csv
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
